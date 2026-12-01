@@ -131,6 +131,20 @@ This counts Chinese characters from after the title and date lines up to the sou
 - Never trim by removing a source label, a date, a currency, a condition on a threshold, the switch condition, the paste-ready prompt, or the first-month line. Those are the parts that keep the answer correct and usable.
 - **Under 1,300:** check whether a section is missing its number, name, or person-specific consequence. Add that. Do not add general sentences.
 
+## The 所以 check on section 2, before anyone sees it
+
+Run this on the saved draft together with count and trim. Read each first-principles item on its own and check two things:
+
+1. **It contains the literal word 所以** (in an English answer, "so"). A consequence that is only implied, or put in a following sentence without the word, does not pass: the word forces the consequence to be written.
+2. **What follows 所以 rules out or ranks a route for this person.** It names something they should not do, or says which of two things comes first. A 所以 that only says something "matters" or "is important" does not pass.
+
+| Does not pass | Why | Passes |
+|---|---|---|
+| 「看完要有很短的下一步。没有这条路, 观看变不成询问。」 | No 所以, and no route is ruled out | 「看的人只会做一个动作。所以结尾只放一个 WhatsApp 按钮, 不放『私讯我』加网址加电话三选一。」 |
+| 「你一周只有 2 小时。所以时间很重要。」 | The 所以 ranks nothing | 「你一周只有 2 小时。所以每条要花一小时以上的做法先排除, 不管效果多好。」 |
+
+If an item fails either check, rewrite that item. If no honest consequence for this person can be written, the item is not a first principle for this answer: delete it, as long as three remain. Count again if the rewrite added length.
+
 ## Delivering and saving
 
 1. **Show the full answer on screen.** All of it, not a summary with a pointer to the file. Show the trimmed version, the same text that is in the file.

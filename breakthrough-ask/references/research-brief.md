@@ -161,7 +161,7 @@ If the checks show the main route needs a tool that is missing, estimate the set
 
 Run this after the research returns and **before writing a single section**. It is a separate step on purpose: research can be accurate and the answer still wrong, because the damage happens when a source sentence is compressed and translated into the answer.
 
-**Build a short ledger.** List every number you intend to use that concerns money, law or regulation, or a tool (prices, discounts, limits, thresholds, deadlines, quotas, accuracy figures). For each one, find the original sentence in the research report and check that your sentence means what it means. Matching the digits is not enough. Check:
+**Build a short ledger.** List every number you intend to use that concerns money, law or regulation, or a tool (prices, discounts, limits, thresholds, deadlines, quotas, accuracy figures). **Counts are numbers too:** "changed N times", "N out of M", "three of the five tools" go in the ledger and need a source like any other figure. If you arrived at a count by tallying a researcher's list yourself, tally it again from that list and write the count the list supports, or leave the count out. For each one, find the original sentence in the research report and check that your sentence means what it means. Matching the digits is not enough. Check:
 
 | Check | The trap |
 |---|---|
@@ -172,12 +172,16 @@ Run this after the research returns and **before writing a single section**. It 
 | Scale words | Million and billion against 万 and 亿 |
 | Date | A number true last year is stated with its date, or left out |
 | The source itself | Cite only pages a researcher actually opened. Never attach a number to a page nobody read |
+| What kind of number it is | When the source calls a figure an assumption, an example, an estimate, a projection, or a rule of thumb, the answer calls it the same thing. A planning assumption of "2%" written as if it were measured data is a wrong statement, even with the right digits and the right source |
+| A schedule, not one value | When a rule or price changes on a timetable (one figure this year, another next year), give the value that applies on the answer's date and the next change with its date. Quoting only the earliest figure in the source misleads a reader who acts next year |
 | Currency and unit on the page | Every price is written with its currency and what it buys: "US$0.24 per minute of audio", never a bare "0.24". If the source is in a foreign currency, keep that currency. A converted figure may sit beside it, marked as approximate with the date |
 | The version on this machine | An accuracy, speed, or limit figure belongs to one model, size, or version. Use the figure for the one actually on this machine or the one the answer recommends. If only a figure for a different one exists, say which one it is for, or leave it out |
 
 **Then check the answer against itself.** Do this once more on the finished draft, since these errors appear during writing:
 
 - **Every number that appears twice is identical.** A count, price, date, or duration stated in one section must be the same in every other section, in the table, and inside any paste-ready prompt or ready-to-send message. "The first 10 customers" in one place and "12 places" in another is an error even if both came from good sources. Search the draft for each key number and compare.
+- **A named quantity has one value everywhere.** The full price, the launch price, the number of seats, the deadline: each is one figure for the whole answer. If section 0 says the full price is one amount, no other section may use a different full price.
+- **Never invent a base to make a source's percentage fit.** If a source says early buyers typically get a certain percentage off, apply it to the answer's own full price and show the result, or state the source's range without doing the sum. Do not introduce a second, higher "full price" so that the discount works out to the figure already chosen.
 - **Every price carries its currency and unit**, in every place it appears, including table cells.
 - **The bottom line, the pick, and the first step agree** on which route is recommended and on how long setup takes.
 

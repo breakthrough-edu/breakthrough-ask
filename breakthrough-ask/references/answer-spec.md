@@ -21,19 +21,21 @@ In English: "Researched on YYYY-MM-DD". Take the date from the system (`date +%F
 
 ## The sections
 
-| # | Section | The reader's question it answers | Good | Filler | Length |
-|---|---|---|---|---|---|
-| 0 | 一句话答案 (Bottom line) | What is the answer to what I asked, and what do you suggest? | Answers yes, partly, or no outright, with one clear recommendation | "It depends" | 3 lines |
-| 1 | 题目 (The real question) | Did you understand me? | States the purpose, the conditions, and the sticking point | The original sentence reworded | 2 to 3 lines |
-| 2 | 第一性原理 (First principles) | What actually decides the result? | Each item carries a "所以" (so) that rules out or ranks an approach for this person | "Content is king" | 3 to 4 items |
-| 3 | 认知地图 (Concept map) | Which ideas must I understand to judge for myself? | Each term in one sentence plus its effect on this person, and one common misconception | A glossary | 4 to 6 lines |
-| 4 | 市场做法 (Market best practice) | What do people who do this well actually do now? | Concrete practices with numbers and sources | "Stay consistent" | 3 to 5 items |
-| 5 | 成败因素, 所以我们 (Why it works or fails, so we) | Why do some succeed and others quit, and which rules should I hold? | Specific causes of failure, closed with three rules | "Keep at it" | 3 that work, 3 that fail, 3 rules |
-| 6 | AI 能接手哪几段 (What AI can take over) | What can Claude Code do here, do only passably, and not do? | Three bands, what must be installed, what was verified on this machine | "AI can greatly improve efficiency" | 4 lines |
-| 7 | 解法比较与选择 (Options and the pick) | Which routes exist, which one, and why? | A table of routes, one clear pick, the condition for switching | "Each has pros and cons" | Table plus 3 lines |
-| 8 | 怎么开始 (How to start) | What do I do today, this week, and how do I know it is working? | A first step that fits in 30 minutes, and a checkpoint with a date or a count | "Make a plan" | 3 steps plus 1 line |
-| 9 | 还不确定的, 与保质期 (Uncertainties and shelf life) | Which claims should I not fully trust, and when do I recheck? | Names the specific claims | "For reference only" | 2 to 3 lines |
-|  | 这次查了什么, 来源 (What was researched, sources) | What did you look at, and can I check it myself? | Research scope, date, numbered sources | | A list |
+| # | Section | The reader's question it answers | Good | Filler | Length | Budget |
+|---|---|---|---|---|---|---|
+| 0 | 一句话答案 (Bottom line) | What is the answer to what I asked, and what do you suggest? | Answers yes, partly, or no outright, with one clear recommendation | "It depends" | 3 lines | 80 |
+| 1 | 题目 (The real question) | Did you understand me? | States the purpose, the conditions, and the sticking point | The original sentence reworded | 2 to 3 lines | 80 |
+| 2 | 第一性原理 (First principles) | What actually decides the result? | Each item carries a "所以" (so) that rules out or ranks an approach for this person | "Content is king" | 3 to 4 items | 180 |
+| 3 | 认知地图 (Concept map) | Which ideas must I understand to judge for myself? | Each term in one sentence plus its effect on this person, and one common misconception | A glossary | 4 to 6 lines | 180 |
+| 4 | 市场做法 (Market best practice) | What do people who do this well actually do now? | Concrete practices with numbers and sources | "Stay consistent" | 3 to 5 items | 160 |
+| 5 | 成败因素, 所以我们 (Why it works or fails, so we) | Why do some succeed and others quit, and which rules should I hold? | Specific causes of failure, closed with three rules | "Keep at it" | 3 that work, 3 that fail, 3 rules | 190 |
+| 6 | AI 能接手哪几段 (What AI can take over) | What can Claude Code do here, do only passably, and not do? | Three bands, what must be installed, what was verified on this machine | "AI can greatly improve efficiency" | 4 lines | 120 |
+| 7 | 解法比较与选择 (Options and the pick) | Which routes exist, which one, and why? | A table of routes, one clear pick, the condition for switching | "Each has pros and cons" | Table plus 3 lines | 180 |
+| 8 | 怎么开始 (How to start) | What do I do today, this week, and how do I know it is working? | A first step that fits in 30 minutes, and a checkpoint with a date or a count | "Make a plan" | 3 steps plus 1 line | 200 |
+| 9 | 还不确定的, 与保质期 (Uncertainties and shelf life) | Which claims should I not fully trust, and when do I recheck? | Names the specific claims | "For reference only" | 2 to 3 lines | 80 |
+|  | 这次查了什么, 来源 (What was researched, sources) | What did you look at, and can I check it myself? | Research scope, date, numbered sources | | A list | not counted |
+
+**Budget** is in Chinese characters and counts everything in the section, including table cells and the paste-ready prompt. The ten budgets add up to about 1,450. They are ceilings to write towards, not minimums to fill: a section that says what it must in fewer characters is finished.
 
 Only section 7 uses a table. Every other section is short bullets or lines. A second table makes the answer look thorough and read slowly.
 
@@ -42,6 +44,8 @@ Only section 7 uses a table. Every other section is short bullets or lines. A se
 ### Section 0, bottom line
 
 Answer the question that was actually asked, in its own terms, in the first line. If they asked "can it", the first word is yes, partly, or no. Then one recommendation. Three lines at most: a reader who stops here must still leave with the answer.
+
+**When the conclusion rests on a fact you assumed, state the condition in the same sentence.** This matters most for thresholds: do not write "you probably do not need to register". Write "if your yearly revenue is under X, you do not need to register; above it, you do", with the real figure and its source. A reader who stops at the bottom line must be able to tell whether it applies to them.
 
 ### Section 2, first principles
 
@@ -85,7 +89,9 @@ Target for the body: **about 1,300 to 1,600 Chinese characters.** Count only Chi
 
 For an answer written in English or another alphabetic language, the equivalent is **about 850 to 1,050 words**, sources block excluded.
 
-Writing every section to its stated length lands inside this range. If the draft runs over, cut inside sections with the swap-topic test below. Do not drop a section to save space, and do not pad to reach the floor.
+The per-section budgets in the table add up to about 1,450, the middle of this range. When the AI section is dropped, the body is about 1,330 and that is fine: do not spread its budget over the others. For an English answer, scale each budget by about two thirds to get words.
+
+Drafts run long far more often than short, because every section feels worth one more line. So the length is measured, not estimated. See "Count and trim" below. Do not drop a section to save space, and do not pad to reach the floor.
 
 ## The one test for every sentence
 
@@ -102,13 +108,32 @@ Writing every section to its stated length lands inside this range. If the draft
 | **Stale research** | The header carries the research date. Every tool fact and price carries its own date. Section 9 names which claims expire first |
 | **Confident wrong statements** | Every claim has a source label or is marked as inferred. Numbers passed the verification pass. Claude Code capabilities are verified on this machine or marked untested |
 | **Filler that fits any topic** | The swap-topic test on every sentence, plus the hard rule on every section |
-| **Too long to use** | Section 0 gives the conclusion in three lines. Every section has a length cap. The first step in section 8 can be done today |
+| **Too long to use** | Section 0 gives the conclusion in three lines. Every section has a budget, and the body is counted and trimmed to 1,600 or under before it is shown. The first step in section 8 can be done today |
 
 Run the four gates on the finished draft before showing it.
 
+## Count and trim, before anyone sees it
+
+Write the finished draft to its file first (see "Delivering and saving" for where), then measure it. Do not judge length by eye.
+
+```bash
+python3 -c "import re,sys; t=open(sys.argv[1],encoding='utf-8').read(); b=re.split(r'\n[#*> ]*这次查了什么', t)[0]; b='\n'.join(b.split('\n')[2:]); print(len(re.findall(r'[\u4e00-\u9fff]', b)))" "<path to the saved answer>"
+```
+
+This counts Chinese characters from after the title and date lines up to the sources heading, which is how the target is defined. For an English answer, count words in the same span instead (`wc -w` on the body).
+
+- **1,300 to 1,600: done.** Show it.
+- **Over 1,600: trim, save, count again.** Repeat until it is inside the range. Cut in this order:
+  1. The sections furthest over their budget. The concept map (3) and why it works or fails (5) are the usual ones: cut the concept map to the terms this person will actually meet this month, and cut each list in section 5 to exactly three short items.
+  2. Any sentence that fails the swap-topic test.
+  3. Anything said twice. A point made in first principles does not need restating in the rules or the pick.
+  4. Table cells written as sentences. A cell is a number or a few words.
+- Never trim by removing a source label, a date, a currency, a condition on a threshold, the switch condition, the paste-ready prompt, or the first-month line. Those are the parts that keep the answer correct and usable.
+- **Under 1,300:** check whether a section is missing its number, name, or person-specific consequence. Add that. Do not add general sentences.
+
 ## Delivering and saving
 
-1. **Show the full answer on screen.** All of it, not a summary with a pointer to the file.
+1. **Show the full answer on screen.** All of it, not a summary with a pointer to the file. Show the trimmed version, the same text that is in the file.
 2. **Save the same text as one markdown file.** The answer carries dates and sources, so the person will come back to it.
    - If the person's workspace has its own rules for where notes or research go (look in the workspace's instruction file, such as `CLAUDE.md`), follow those rules, including their naming convention.
    - Otherwise save in the current folder, with a name built from the topic and the date, for example `ask-walk-in-customers-2026-01-15.md`.

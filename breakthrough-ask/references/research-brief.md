@@ -36,6 +36,8 @@ If subagents are not available in this environment, run the same research yourse
 
 Each subagent starts with no knowledge of this conversation. The brief is everything it knows.
 
+**While they are out, wait for their results.** Run the machine checks from part 3 in the meantime, then wait. Do not schedule a wake-up, set a timer, or poll: the results come back to you on their own. Do not start writing the answer from memory while waiting, and do not write any section until every subagent has reported.
+
 ### The six must-haves of every brief
 
 1. **Give situation cues, not premises.** Write who the person is, what result they want, and what conditions they work under. Do not write the conclusion into the task. "Find the best Claude Code workflow for X" has already asserted that Claude Code is the answer, and a researcher handed a premise returns it confirmed. Write "a one-person shop wants X, has Y, two hours a week: how do people in that position get X done today?"
@@ -96,6 +98,10 @@ RULES
 8. If web search or web fetch does not work for you, stop and say so in
    the first line of your reply. Do not answer from memory as if you had
    searched.
+9. Someone is waiting on this. Aim to report within about 6 minutes:
+   opening the 5 to 8 most relevant pages properly is worth more than
+   skimming 20. When you have enough to answer the question with
+   sources, stop and report. Say what you did not get to.
 
 RETURN FORMAT
 ## Findings
@@ -134,6 +140,8 @@ Why they exist: whether Claude Code can do a job on this person's computer is a 
 - The basics the job leans on (operating system version, free disk space with `df -h`)
 - If the person pointed at a folder of their material: how many files, which formats, how big (`ls`, `file`, `du -sh`). Look at names and sizes. Do not open or read the contents of private files.
 
+**Report what the recommended tool can use, not what happens to be on the disk.** A file or program that belongs to another application does not count as available. A speech model sitting inside some other app's private folder, a runtime bundled inside an editor, a tool installed for a different user: finding one of these is not the same as the route in the answer being able to use it. For each check, the question is "can the tool this answer recommends call this, from where it is, as it is?" If you cannot tell, record what you saw and where, and mark the capability untested. Also note the exact version or model size you found, since capability figures differ between them.
+
 **The line you do not cross.** ⛔ Read-only means nothing on the machine is different afterwards:
 
 - No installing, upgrading, or downloading (`brew install`, `npm install`, `pip install`, `curl` to fetch a tool)
@@ -164,6 +172,14 @@ Run this after the research returns and **before writing a single section**. It 
 | Scale words | Million and billion against 万 and 亿 |
 | Date | A number true last year is stated with its date, or left out |
 | The source itself | Cite only pages a researcher actually opened. Never attach a number to a page nobody read |
+| Currency and unit on the page | Every price is written with its currency and what it buys: "US$0.24 per minute of audio", never a bare "0.24". If the source is in a foreign currency, keep that currency. A converted figure may sit beside it, marked as approximate with the date |
+| The version on this machine | An accuracy, speed, or limit figure belongs to one model, size, or version. Use the figure for the one actually on this machine or the one the answer recommends. If only a figure for a different one exists, say which one it is for, or leave it out |
+
+**Then check the answer against itself.** Do this once more on the finished draft, since these errors appear during writing:
+
+- **Every number that appears twice is identical.** A count, price, date, or duration stated in one section must be the same in every other section, in the table, and inside any paste-ready prompt or ready-to-send message. "The first 10 customers" in one place and "12 places" in another is an error even if both came from good sources. Search the draft for each key number and compare.
+- **Every price carries its currency and unit**, in every place it appears, including table cells.
+- **The bottom line, the pick, and the first step agree** on which route is recommended and on how long setup takes.
 
 **The snippet rule.** A number labelled "search snippet only" may not go into the market practice, AI capability, or options sections (4, 6, 7 in the full numbering) as a checked fact. You have three choices: open the page yourself now and confirm it, mark the number 未核原文 in the answer (in English: "not checked against the original"), or leave it out. Leaving it out is usually right.
 
